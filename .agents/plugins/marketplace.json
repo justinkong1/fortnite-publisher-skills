@@ -1,0 +1,16 @@
+{
+  "name": "fortnite-publisher-skills",
+  "interface": {
+    "displayName": "Fortnite Publisher Skills"
+  },
+  "plugins": [
+    {
+      "name": "fortnite-publisher",
+      "pluginId": "Plugin_5f14839fe9248191b67de248aa291614",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fortnite-publisher"
+      }
+    }
+  ]
+}

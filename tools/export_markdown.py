@@ -3,8 +3,9 @@ import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STANDARD = ROOT / "skills" / "fortnite-publisher"
-QA = ROOT / "skills" / "fortnite-publisher-qa"
+SKILLS = ROOT / "plugins" / "fortnite-publisher" / "skills"
+STANDARD = SKILLS / "fortnite-publisher"
+QA = SKILLS / "fortnite-publisher-qa"
 
 
 def read(path):
