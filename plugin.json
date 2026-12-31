@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fortnite-publisher",
+  "version": "1.0.0",
+  "description": "Prepare Fortnite island releases from existing private builds by default, with optional isolated gameplay QA.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Fortnite Publisher",
+        "shortDescription": "Island releases and QA",
+        "longDescription": "Standard checks the selected private build, listing, artwork and review status without opening UEFN or Fortnite. Full QA adds playtesting on request in a safe test session. Submission requires the operator's authorized Creator Portal access.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/upload.svg",
+        "composerIcon": "./assets/upload.svg",
+        "defaultPrompt": [
+          "Check my Fortnite island for release using Standard. Leave UEFN and Fortnite untouched and do not submit.",
+          "Review my island description and thumbnails against the selected private build.",
+          "Plan a Full QA playtest on an isolated workstation without launching anything."
+        ]
+      }
+    }
+  }
+}

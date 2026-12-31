@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fortnite Publisher - Full QA"
+  short_description: "Playtest an isolated Fortnite build before publishing"
+  default_prompt: "Use $fortnite-publisher-qa to check for active work, test the requested island in an isolated session and report release readiness."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fortnite Publisher - Standard"
+  short_description: "Publish an existing Fortnite build without playtesting"
+  default_prompt: "Use $fortnite-publisher to check the intended Fortnite island and prepare a release from an eligible private build without touching the editor or game."
